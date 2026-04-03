@@ -33,70 +33,156 @@ aside {
 }
 
 aside .tabs {
-    flex: 1;
-    margin: 20px 0;
+  flex: 1;
+  margin: 20px 0;
 }
 aside .tabs .tab {
-    padding-left: 20px;
-    position: relative;
-    margin: 10px 0;
-    cursor: pointer;
+  padding-left: 20px;
+  position: relative;
+  margin: 10px 0;
+  cursor: pointer;
 }
 aside .tab.active::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 4px;
-    height: 100%;
-    background: var(--primary);
-    border-radius: 0 20px 20px 0;
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background: var(--primary);
+  border-radius: 0 20px 20px 0;
 }
 aside .tab .item {
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    padding: 10px;
-    color: var(--text-muted-02);
-    border-radius: 21px;
-    transition: var(--transition);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px;
+  color: var(--text-muted-02);
+  border-radius: 21px;
+  transition: var(--transition);
 }
 aside .tab .item:hover {
-    background: var(--ui-secondary);
-    color: var(--text-color);
-    transform: translateX(10px);
+  background: var(--ui-secondary);
+  color: var(--text-color);
+  transform: translateX(10px);
 }
 aside .tab.active .item {
-    background: rgb(var(--primary-rgb), 0.1);
-    color: var(--primary);
+  background: rgb(var(--primary-rgb), 0.1);
+  color: var(--primary);
 }
 aside .tab .item .count {
-    font-size: 12px;
-    background: var(--primary);
-    color: var(--color-white);
-    padding: 2px 6px;
-    margin-left: auto;
-    border-radius: 10px;
+  font-size: 12px;
+  background: var(--primary);
+  color: var(--color-white);
+  padding: 2px 6px;
+  margin-left: auto;
+  border-radius: 10px;
 }
 
 aside .bottom {
-    padding: 20px;
+  padding: 20px;
 }
 aside.item-tabs {
-    margin: 20px 0;
+  margin: 20px 0;
 }
 aside .item-tabs .item-tab {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 7px;
-    margin: 10px 0;
-    cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px;
+  margin: 10px 0;
+  cursor: pointer;
 }
 
 aside .user {
-    display: flex;
-    align-items: center;
-    gap: 7px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+#toggle-sidebar {
+  display: none;
+  opacity: 0;
+  visibility: hidden;
+  width: 0;
+  height: 0;
+}
+/* Sidebar Responsive Code */
+@media only screen and (max-width: 1180px) {
+  #toggle-sidebar:checked ~ aside {
+    left: 0;
+  }
+  aside {
+    width: 100%;
+    max-width: 320px;
+    left: -370px;
+  }
 }
 /* -------------- Sidebar End ----------------- */
+
+/* -------------- Main Start ----------------- */
+main {
+  padding-left: 250px;
+  width: 100%;
+  max-width: 100vw;
+}
+
+/* -------------- Nav Start ----------------- */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 30px;
+  padding: 10px 20px;
+}
+nav .logo {
+  margin-right: auto;
+  display: none;
+}
+nav .search-bar,
+nav .user {
+  display: flex;
+  align-items: center;
+}
+nav .search-bar {
+  background: var(--ui-secondary);
+  border: solid 1.5px var(--border);
+  border-radius: 10px;
+}
+nav .user {
+  gap: 20px;
+}
+nav .menu-btn {
+  display: none;
+}
+/* Navbar Responsive Code */
+@media only screen and (max-width: 1180px) {
+  nav {
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 90;
+    background: var(--ui-base);
+  }
+  nav .logo,
+  nav .menu-btn {
+    display: flex;
+  }
+}
+@media only screen and (max-width: 600px) {
+    nav .search-bar{
+        display: none;
+    }
+}
+/* -------------- Nav End ----------------- */
+
+
+
+
+/* Main Responsive Code */
+@media only screen and (max-width: 1180px) {
+  main {
+    padding-left: 0;
+  }
+}
+/* -------------- Main End ----------------- */

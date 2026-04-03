@@ -5,14 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Financial Dashboard</title>
     <link rel="stylesheet" href="./CSS/index.css" />
-    <link rel="stylesheet" href="./CSS/main.css">
+    <link rel="stylesheet" href="./CSS/main.css" />
   </head>
   <body>
     <!-- Sidebar Start -->
+    <input type="checkbox" name="" id="toggle-sidebar" />
     <aside>
       <div class="logo">
         <i data-lucide="loader-pinwheel" class="primary logo-icon"></i>
-        <h3>now<span class="primary">Pay</span></h3>
+        <h2>now<span class="primary">Pay</span></h2>
       </div>
       <div class="tabs">
         <div class="tab active">
@@ -62,32 +63,60 @@
 
       <div class="bottom">
         <div class="item-tabs">
-            <div class="item-tab">
-                <i data-lucide="hand-helping"></i>
-                <h3>Get Help</h3>
-            </div>
-            <div class="item-tab">
-                <i data-lucide="sun-moon"></i>
-                <h3>Theme</h3>
-            </div>
+          <div class="item-tab">
+            <i data-lucide="hand-helping"></i>
+            <h3>Get Help</h3>
+          </div>
+          <div class="item-tab">
+            <i data-lucide="sun-moon"></i>
+            <h3>Theme</h3>
+          </div>
         </div>
 
         <div class="user">
-            <div class="profile">
-                <img src="./assets/profile1.png" alt="user">
-            </div>
-            <div class="details">
-                <h4 class="name">
-                    Rucha Chobe
-                </h4>
-                <p class="muted">
-                    User
-                </p>
-            </div>
+          <div class="profile">
+            <img src="./assets/profile1.png" alt="user" />
+          </div>
+          <div class="details">
+            <h4 class="name">Rucha Chobe</h4>
+            <p class="muted">User</p>
+          </div>
         </div>
       </div>
     </aside>
     <!-- Sidebar End -->
+
+    <!-- Main Content Start -->
+    <main>
+      <!-- NAVBAR START -->
+      <nav>
+        <div class="logo">
+          <i data-lucide="loader-pinwheel" class="primary logo-icon"></i>
+          <h3>now<span class="primary">Pay</span></h3>
+        </div>
+        <div class="search-bar">
+          <input type="text" placeholder="Search history" />
+          <div class="icon-wrapper">
+            <i data-lucide="search"></i>
+          </div>
+        </div>
+        <div class="user">
+          <div class="icon-wrapper">
+            <i data-lucide="bell-ring"></i>
+          </div>
+          <div class="profile">
+            <img src="./assets/profile1.png" alt="user" />
+          </div>
+          <label for="toggle-sidebar" class="rounded-icon-btn menu-btn">
+            <i data-lucide="menu"></i>
+          </label>
+        </div>
+      </nav>
+      <!-- NAVBAR END -->
+
+      
+    </main>
+    <!-- Main Content End -->
 
     <!-- lucide icon url -->
     <script src="https://unpkg.com/lucide@latest"></script>
