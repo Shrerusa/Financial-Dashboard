@@ -176,7 +176,239 @@ nav .menu-btn {
 }
 /* -------------- Nav End ----------------- */
 
+/* -------------- Container Start ----------------- */
+.container {
+  display: grid;
+  grid-template-columns: 400px auto;
+  padding-bottom: 70px;
+}
+.container .column {
+  padding: 20px;
+}
+.container .title {
+  margin-bottom: 40px;
+}
+.container .icon {
+  width: 45px;
+}
+.container .row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.container .currency {
+  font-size: 33px;
+  font-weight: 500;
+  color: var(--text-muted-02);
+}
+.container input {
+  flex: 1;
+  font-size: 33px;
+  font-weight: 500;
+}
+.container .profile{
+  width: 2.7rem;
+  height: 2.7rem;
+  min-width: 2.7rem;
+  min-height: 2.7rem;
+  max-width: 2.7rem;
+  max-height: 2.7rem;
+}
 
+
+/* -------------- Visa Card Start ----------------- */
+.visa-card{
+  height: 230px;
+  color: var(--color-white);
+  perspective: 1000px;
+}
+.visa-card-inner{
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transition: transform 1s;
+  transform-style: preserve-3d;
+}
+.visa-card .front,
+.visa-card .back {
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(45deg, #0045c7, var(--primary));
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 20px 30px;
+  border-radius: 15px;
+  overflow: hidden;
+  z-index: 2;
+  backface-visibility: hidden;
+  box-shadow: var(--shadow-3);
+}
+.visa-card .map-img {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0.2;
+  z-index: 1;
+}
+.visa-card .card-no{
+  font-size: 20px;
+  margin-top: 30px;
+}
+.visa-card .card-holder{
+  font-size: 12px;
+  margin-top: 30px;
+}
+.visa-card .name {
+  font-size: 10px;
+  margin-top: 20px;
+}
+.visa-card .bar {
+  background: var(--color-dark);
+  margin: 0 -30px;
+  height: 40px;
+}
+.visa-card .card-cvv{
+  margin-top: 20px;
+  background: var(--ui-base);
+}
+.visa-card .card-cvv div {
+  flex: 1;
+}
+.visa-card .card-cvv img {
+  width: 100%;
+  height: 40px;
+  line-height: 0;
+}
+.visa-card .card-cvv p {
+  color: var(--text-muted);
+  font-size: 18px;
+  padding: 10px 20px;
+}
+.visa-card .card-text {
+  font-size: 12px;
+  margin: 10px;
+}
+.visa-card .signature {
+  margin-top: 10px;
+}
+.visa-card .back {
+  transform: rotateY(180deg);
+}
+.visa-card:hover .visa-card-inner {
+  transform: rotateY(180deg);
+}
+/* -------------- Visa Card End ----------------- */
+
+
+/* -------------- Send Money Start ----------------- */
+.send-money {
+  margin-top: 60px;
+}
+.balance {
+  padding: 20px;
+  box-shadow: var(--shadow-1);
+  border-radius: 20px;
+  overflow: hidden;
+}
+.balance .add-fund-btn {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  box-shadow: var(--shadow-2);
+  background: var(--ui-base);
+  color: var(--text-color);
+}
+.balance .icon {
+  width: 30px;
+}
+.amount {
+  padding: 10px 20px;
+  margin-top: 40px;
+  border-radius: 20px;
+  box-shadow: var(--shadow-2);
+  background: var(--ui-base);
+}
+.amount .user {
+  justify-content: flex-start;
+  gap: 10px;
+}
+.price-input {
+  justify-content: flex-start;
+  margin-top: 20px;
+  width: 100%;
+}
+.receiver {
+  margin-top: 40px;
+  padding: 10px 20px;
+  justify-content: flex-start;
+  gap: 10px;
+}
+.receiver .rounded-icon-btn {
+  margin-left: auto;
+  background: rgb(var(--primary-rgb), 0.1);
+  color: var(--primary);
+}
+.send-money-btn {
+  display: block;
+  width: 80%;
+  margin: 30px auto;
+}
+/* -------------- Send Money End ----------------- */
+
+/* -------------- Quick Transfer Start ----------------- */
+.quick-transfer {
+  padding: 20px 30px;
+  border: solid 1.5px var(--border);
+  margin-top: 40px;
+  border-radius: 20px;
+}
+.quick-transfer .available-balance {
+  margin-bottom: 40px;
+}
+.quick-transfer .transfer-input {
+  border: solid 1.5px var(--primary);
+  padding: 20px;
+  border-radius: 20px;
+}
+.quick-transfer .transfer-input p {
+  margin-bottom: 10px;
+}
+.quick-transfer .action-button {
+  margin-top: 40px;
+  padding: 20px 0;
+  text-align: center;
+}
+.quick-transfer .rounded-icon-btn {
+  width: 2.5rem;
+  height: 2.5rem;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  max-width: 2.5rem;
+  max-height: 2.5rem;
+  border: solid 1.5px var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  margin-bottom: 20px;
+  border-radius: 20px;
+}
+.quick-transfer .item {
+  transition: var(--transition);
+  cursor: pointer;
+}
+.quick-transfer .item:hover, 
+.quick-transfer .item:hover .muted {
+  color: var(--primary);
+}
+  
+/* -------------- Quick Transfer End ----------------- */
+
+/* -------------- Container End ----------------- */
 
 
 /* Main Responsive Code */
