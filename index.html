@@ -1,280 +1,427 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Financial Dashboard</title>
-    <link rel="stylesheet" href="./CSS/index.css" />
-    <link rel="stylesheet" href="./CSS/main.css" />
-  </head>
-  <body>
-    <!-- Sidebar Start -->
-    <input type="checkbox" name="" id="toggle-sidebar" />
-    <aside>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Financial Dashboard</title>
+  <link rel="stylesheet" href="./CSS/index.css" />
+  <link rel="stylesheet" href="./CSS/main.css" />
+  <link rel="icon" type="image/svg+xml" href="./assets/ruuPay.svg">
+</head>
+
+<body>
+  <!-- Sidebar Start -->
+  <input type="checkbox" name="" id="toggle-sidebar" />
+  <aside>
+    <div class="logo">
+      <i data-lucide="badge-indian-rupee" class="primary logo-icon"></i>
+      <h2>ruu<span class="primary">Pay</span></h2>
+    </div>
+    <div class="tabs">
+      <div class="tab active">
+        <a href="#" class="item">
+          <i data-lucide="layout-dashboard"></i>
+          <h3>Dashboard</h3>
+        </a>
+      </div>
+      <div class="tab">
+        <a href="#" class="item">
+          <i data-lucide="message-circle-more"></i>
+          <h3>Message</h3>
+          <div class="count">9+</div>
+        </a>
+      </div>
+      <div class="tab">
+        <a href="#" class="item">
+          <i data-lucide="scroll-text"></i>
+          <h3>Invoices</h3>
+        </a>
+      </div>
+      <div class="tab">
+        <a href="#" class="item">
+          <i data-lucide="wallet"></i>
+          <h3>Wallet</h3>
+        </a>
+      </div>
+      <div class="tab">
+        <a href="#" class="item">
+          <i data-lucide="chart-column-big"></i>
+          <h3>Analytics</h3>
+        </a>
+      </div>
+      <div class="tab">
+        <a href="#" class="item">
+          <i data-lucide="monitor-dot"></i>
+          <h3>My Activity</h3>
+        </a>
+      </div>
+      <div class="tab">
+        <a href="#" class="item">
+          <i data-lucide="settings"></i>
+          <h3>Settings</h3>
+        </a>
+      </div>
+    </div>
+
+    <div class="bottom">
+      <div class="item-tabs">
+        <div class="item-tab">
+          <i data-lucide="hand-helping"></i>
+          <h3>Get Help</h3>
+        </div>
+        <div class="item-tab" id="theme-switch">
+          <i data-lucide="sun-moon"></i>
+          <h3>Theme</h3>
+        </div>
+      </div>
+
+      <div class="user">
+        <div class="profile">
+          <img src="./assets/profile1.png" alt="user" />
+        </div>
+        <div class="details">
+          <h4 class="name">Rucha Chobe</h4>
+          <p class="muted">User</p>
+        </div>
+      </div>
+    </div>
+  </aside>
+  <!-- Sidebar End -->
+
+  <!-- Main Content Start -->
+  <main>
+    <!-- NAVBAR START -->
+    <nav>
       <div class="logo">
-        <i data-lucide="loader-pinwheel" class="primary logo-icon"></i>
-        <h2>now<span class="primary">Pay</span></h2>
+        <i data-lucide="badge-indian-rupee" class="primary logo-icon"></i>
+        <h2>ruu<span class="primary">Pay</span></h2>
       </div>
-      <div class="tabs">
-        <div class="tab active">
-          <a href="#" class="item">
-            <i data-lucide="layout-dashboard"></i>
-            <h3>Dashboard</h3>
-          </a>
-        </div>
-        <div class="tab">
-          <a href="#" class="item">
-            <i data-lucide="message-circle-more"></i>
-            <h3>Message</h3>
-            <div class="count">9+</div>
-          </a>
-        </div>
-        <div class="tab">
-          <a href="#" class="item">
-            <i data-lucide="scroll-text"></i>
-            <h3>Invoices</h3>
-          </a>
-        </div>
-        <div class="tab">
-          <a href="#" class="item">
-            <i data-lucide="wallet"></i>
-            <h3>Wallet</h3>
-          </a>
-        </div>
-        <div class="tab">
-          <a href="#" class="item">
-            <i data-lucide="chart-column-big"></i>
-            <h3>Analytics</h3>
-          </a>
-        </div>
-        <div class="tab">
-          <a href="#" class="item">
-            <i data-lucide="monitor-dot"></i>
-            <h3>My Activity</h3>
-          </a>
-        </div>
-        <div class="tab">
-          <a href="#" class="item">
-            <i data-lucide="settings"></i>
-            <h3>Settings</h3>
-          </a>
+      <div class="search-bar">
+        <input type="text" placeholder="Search history" />
+        <div class="icon-wrapper">
+          <i data-lucide="search"></i>
         </div>
       </div>
-
-      <div class="bottom">
-        <div class="item-tabs">
-          <div class="item-tab">
-            <i data-lucide="hand-helping"></i>
-            <h3>Get Help</h3>
-          </div>
-          <div class="item-tab">
-            <i data-lucide="sun-moon"></i>
-            <h3>Theme</h3>
-          </div>
+      <div class="user">
+        <div class="icon-wrapper">
+          <i data-lucide="bell-ring"></i>
         </div>
-
-        <div class="user">
-          <div class="profile">
-            <img src="./assets/profile1.png" alt="user" />
-          </div>
-          <div class="details">
-            <h4 class="name">Rucha Chobe</h4>
-            <p class="muted">User</p>
-          </div>
+        <div class="profile">
+          <img src="./assets/profile1.png" alt="user" />
         </div>
+        <label for="toggle-sidebar" class="rounded-icon-btn menu-btn">
+          <i data-lucide="menu"></i>
+        </label>
       </div>
-    </aside>
-    <!-- Sidebar End -->
+    </nav>
+    <!-- NAVBAR END -->
 
-    <!-- Main Content Start -->
-    <main>
-      <!-- NAVBAR START -->
-      <nav>
-        <div class="logo">
-          <i data-lucide="loader-pinwheel" class="primary logo-icon"></i>
-          <h2>now<span class="primary">Pay</span></h2>
-        </div>
-        <div class="search-bar">
-          <input type="text" placeholder="Search history" />
-          <div class="icon-wrapper">
-            <i data-lucide="search"></i>
+    <!-- Container Start -->
+    <section class="container">
+      <!-- First Column Start -->
+      <div class="column">
+        <h2 class="title">My Virtual Card</h2>
+        <div class="visa-card">
+          <div class="visa-card-inner">
+            <!-- Front of Card -->
+            <div class="front">
+              <img src="./assets/worldMap.png" alt="world" class="map-img" />
+              <div class="row">
+                <img src="./assets/chip.png" alt="chip" class="icon" />
+                <img src="./assets/visa.png" alt="visa" class="icon" />
+              </div>
+              <div class="row card-no">
+                <p>1006</p>
+                <p>1411</p>
+                <p>2603</p>
+                <p>0114</p>
+              </div>
+              <div class="row card-holder">
+                <p>CARD HOLDER</p>
+                <p>VALID TILL</p>
+              </div>
+              <div class="row name">
+                <p>RUCHA CHOBE</p>
+                <p>12/30</p>
+              </div>
+            </div>
+            <!-- Back of Card -->
+            <div class="back">
+              <img src="./assets/worldMap.png" alt="" class="map-img" />
+              <div class="bar"></div>
+              <div class="row card-cvv">
+                <div>
+                  <img src="./assets/partern.jpg" alt="partern" />
+                </div>
+                <p>567</p>
+              </div>
+              <div class="row card-text">
+                <p>
+                  ruuPay's virtual card enables secure, instant payment,
+                  giving you easy access to finds and seamless financial
+                  management.
+                </p>
+              </div>
+              <div class="row signature">
+                <p>CUSTOMER SIGNATURE</p>
+                <img src="./assets/visa.png" alt="sign" class="icon" />
+              </div>
+            </div>
           </div>
         </div>
-        <div class="user">
-          <div class="icon-wrapper">
-            <i data-lucide="bell-ring"></i>
-          </div>
-          <div class="profile">
-            <img src="./assets/profile1.png" alt="user" />
-          </div>
-          <label for="toggle-sidebar" class="rounded-icon-btn menu-btn">
-            <i data-lucide="menu"></i>
-          </label>
-        </div>
-      </nav>
-      <!-- NAVBAR END -->
 
-      <!-- Container Start -->
-      <section class="container">
-        <!-- First Column Start -->
-        <div class="column">
-          <h2 class="title">My Virtual Card</h2>
-          <div class="visa-card">
-            <div class="visa-card-inner">
-              <!-- Front of Card -->
-              <div class="front">
-                <img src="./assets/worldMap.png" alt="world" class="map-img" />
-                <div class="row">
-                  <img src="./assets/chip.png" alt="chip" class="icon" />
-                  <img src="./assets/visa.png" alt="visa" class="icon" />
+        <div class="send-money">
+          <h2 class="title">Send Money</h2>
+          <div class="row balance">
+            <div>
+              <h1>₹50,000</h1>
+              <p><span class="success">+2.03%</span> (₹1,379)</p>
+            </div>
+            <button class="add-fund-btn">
+              <img src="./assets/mastercard.png" alt="mastercard" class="icon" />
+              Add fund
+            </button>
+          </div>
+          <div class="amount">
+            <div class="row user">
+              <div class="profile">
+                <img src="./assets/profile1.png" alt="profile" />
+              </div>
+              <p class="muted">Enter the amount</p>
+            </div>
+            <div class="row price-input">
+              <p class="currency">₹</p>
+              <input type="text" placeholder="0.00" />
+              <div class="row">
+                <div class="profile">
+                  <img src="./assets/in-flag.png" alt="IN" />
                 </div>
-                <div class="row card-no">
-                  <p>1006</p>
-                  <p>1411</p>
-                  <p>2603</p>
-                  <p>0114</p>
-                </div>
-                <div class="row card-holder">
-                  <p>CARD HOLDER</p>
-                  <p>VALID TILL</p>
-                </div>
-                <div class="row name">
-                  <p>RUCHA CHOBE</p>
-                  <p>12/30</p>
+                <div class="profile">
+                  <img src="./assets/in-flag.png" alt="IN" />
                 </div>
               </div>
-              <!-- Back of Card -->
-              <div class="back">
-                <img src="./assets/worldMap.png" alt="" class="map-img" />
-                <div class="bar"></div>
-                <div class="row card-cvv">
-                  <div>
-                    <img src="./assets/partern.jpg" alt="partern" />
-                  </div>
-                  <p>567</p>
+            </div>
+          </div>
+          <div class="row receiver">
+            <div class="profile">
+              <img src="./assets/profile2.png" alt="" />
+            </div>
+            <h3 class="name">Rancho Eve</h3>
+            <div class="rounded-icon-btn">
+              <i data-lucide="plus"></i>
+            </div>
+          </div>
+          <button class="btn btn-primary send-money-btn">Send Money</button>
+        </div>
+
+        <div class="quick-transfer">
+          <h2 class="title">Quick Transfer</h2>
+          <div class="row available-balance">
+            <p class="muted">Balance</p>
+            <h1>₹50,000</h1>
+          </div>
+          <div class="transfer-input">
+            <p class="muted">Enter the amount</p>
+            <div class="row">
+              <p class="currency">₹</p>
+              <input type="text" placeholder="0.00" />
+              <div class="row">
+                <div class="profile">
+                  <img src="./assets/in-flag.png" alt="" />
                 </div>
-                <div class="row card-text">
-                  <p>
-                    nowPay's virtual card enables secure, instant payment,
-                    giving you easy access to finds and seamless financial
-                    management.
-                  </p>
+                <div class="profile">
+                  <img src="./assets/in-flag.png" alt="" />
                 </div>
-                <div class="row signature">
-                  <p>CUSTOMER SIGNATURE</p>
-                  <img src="./assets/visa.png" alt="sign" class="icon" />
+              </div>
+            </div>
+          </div>
+          <div class="row action-button">
+            <div class="item">
+              <div class="rounded-icon-btn">
+                <i data-lucide="send"></i>
+              </div>
+              <p class="muted">Send</p>
+            </div>
+            <div class="item">
+              <div class="rounded-icon-btn">
+                <i data-lucide="hand-coins"></i>
+              </div>
+              <p class="muted">Receive</p>
+            </div>
+            <div class="item">
+              <div class="rounded-icon-btn">
+                <i data-lucide="scroll-text"></i>
+              </div>
+              <p class="muted">Invoice</p>
+            </div>
+            <div class="item">
+              <div class="rounded-icon-btn">
+                <i data-lucide="group"></i>
+              </div>
+              <p class="muted">More</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- First Column End -->
+
+      <!-- Second Column Start -->
+      <div class="column">
+        <!-- Card Flow -->
+        <div class="cash-flow">
+          <div class="cash-flow-header">
+            <h2 class="title">Cash Flow</h2>
+            <div class="row round-btns">
+              <div class="rounded-icon-btn">
+                <i data-lucide="trending-up" class="icon"></i>
+              </div>
+              <div class="rounded-icon-btn">
+                <i data-lucide="chart-column-stacked" class="icon"></i>
+              </div>
+            </div>
+          </div>
+          <div class="row trend-report">
+            <div class="rounded-icon-btn btn-primary">
+              <i data-lucide="trending-up" class="icon"></i>
+            </div>
+            <h3>Savings</h3>
+            <i data-lucide="trending-up" class="icon primary"></i>
+            <p class="success">+2.03%</p>
+          </div>
+          <canvas id="myChart" style="width: 100%; height: 100%;">
+
+          </canvas>
+        </div>
+
+        <div class="statistics-grid">
+          <div class="statistics">
+            <h2 class="title">Statistics</h2>
+            <div class="boxes">
+              <div class="box">
+                <div class="rounded-icon-btn">
+                  <i data-lucide="git-branch-plus" class="icon danger"></i>
+                </div>
+                <div>
+                  <h4>203k</h4>
+                  <p class="muted">Users Trust</p>
+                </div>
+              </div>
+
+              <div class="box">
+                <div class="rounded-icon-btn">
+                  <i data-lucide="flag" class="icon primary"></i>
+                </div>
+                <div>
+                  <h4>20 Countries</h4>
+                  <p class="muted">Global Reach</p>
+                </div>
+              </div>
+
+              <div class="box">
+                <div class="rounded-icon-btn">
+                  <i data-lucide="badge-indian-rupee" class="icon success"></i>
+                </div>
+                <div>
+                  <h4>₹1.3m</h4>
+                  <p class="muted">Transactions</p>
+                </div>
+              </div>
+
+              <div class="box">
+                <div class="rounded-icon-btn">
+                  <i data-lucide="star" class="icon warning"></i>
+                </div>
+                <div>
+                  <h4>3k</h4>
+                  <p class="muted">Reviews</p>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="send-money">
-            <h2 class="title">Send Money</h2>
-            <div class="row balance">
-              <div>
-                <h1>₹50,000</h1>
-                <p><span class="success">+2.03%</span> (₹1,379)</p>
+          <!-- Contact History -->
+          <div class="contact-history">
+            <div class="row contact-history-header">
+              <h2 class="title">Contact History</h2>
+              <div class="row">
+                <div class="rounded-icon-btn">
+                  <i data-lucide="pencil" class="icon"></i>
+                </div>
+                <div class="rounded-icon-btn">
+                  <i data-lucide="search" class="icon"></i>
+                </div>
               </div>
-              <button class="add-fund-btn">
-                <img src="./assets/mastercard.png" alt="mastercard" class="icon"/>
-                Add fund
-              </button>
             </div>
-            <div class="amount">
+
+            <p class="muted">25 new contact added</p>
+            <div class="profile-container">
               <div class="row user">
                 <div class="profile">
-                  <img src="./assets/profile1.png" alt="profile" />
+                  <img src="./assets/user1.png" alt="profile" />
                 </div>
-                <p class="muted">Enter the amount</p>
-              </div>
-              <div class="row price-input">
-                <p class="currency">₹</p>
-                <input type="text" placeholder="0.00" />
-                <div class="row">
-                  <div class="profile">
-                    <img src="./assets/in-flag.png" alt="IN" />
-                  </div>
-                  <div class="profile">
-                    <img src="./assets/in-flag.png" alt="IN" />
-                  </div>
+                <div>
+                  <h3>Aish</h3>
+                  <p class="muted">₹1,200</p>
                 </div>
               </div>
-            </div>
-            <div class="row receiver">
-              <div class="profile">
-                <img src="./assets/profile2.png" alt="">
-              </div>
-              <h3 class="name"> Rancho Eve </h3>
-              <div class="rounded-icon-btn">
-                <i data-lucide="plus"></i>
-              </div>
-            </div>
-            <button class="btn btn-primary send-money-btn">Send Money</button>
-          </div>
 
-          <div class="quick-transfer">
-            <h2 class="title">Quick Transfer</h2>
-            <div class="row available-balance">
-              <p class="muted">Balance</p>
-              <h1>₹50,000</h1>
-            </div>
-            <div class="transfer-input">
-              <p class="muted">Enter the amount</p>
-              <div class="row">
-                <p class="currency">₹</p>
-                <input type="text" placeholder="0.00">
-                <div class="row">
-                  <div class="profile">
-                    <img src="./assets/in-flag.png" alt="">
-                  </div>
-                  <div class="profile">
-                    <img src="./assets/in-flag.png" alt="">
-                  </div>
+              <div class="row user">
+                <div class="profile">
+                  <img src="./assets/user2.png" alt="profile" />
+                </div>
+                <div>
+                  <h3>Aadi</h3>
+                  <p class="muted">₹5,000</p>
                 </div>
               </div>
-            </div>
-            <div class="row action-button">
-              <div class="item">
-                <div class="rounded-icon-btn">
-                  <i data-lucide="send"></i>
+
+              <div class="row user">
+                <div class="profile">
+                  <img src="./assets/user3.png" alt="profile" />
                 </div>
-                <p class="muted">Send</p>
+                <div>
+                  <h3>Dugu</h3>
+                  <p class="muted">₹3,500</p>
+                </div>
               </div>
-              <div class="item">
-                <div class="rounded-icon-btn">
-                  <i data-lucide="hand-coins"></i>
+
+              <div class="row user">
+                <div class="profile">
+                  <img src="./assets/user4.png" alt="profile" />
                 </div>
-                <p class="muted">Receive</p>
-              </div>
-              <div class="item">
-                <div class="rounded-icon-btn">
-                  <i data-lucide="scroll-text"></i>
+                <div>
+                  <h3>Satu</h3>
+                  <p class="muted">₹2,000</p>
                 </div>
-                <p class="muted">Invoice</p>
-              </div>
-              <div class="item">
-                <div class="rounded-icon-btn">
-                  <i data-lucide="group"></i>
-                </div>
-                <p class="muted">More</p>
               </div>
             </div>
           </div>
         </div>
-        <!-- First Column End -->
-         
-        <!-- Second Column Start -->
-        <div class="column"></div>
-        <!-- Second Column End -->
-      </section>
-      <!-- Container End -->
-    </main>
-    <!-- Main Content End -->
 
-    <!-- lucide icon url -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <script>
-      lucide.createIcons();
-    </script>
-  </body>
+        <div class="transactions">
+          <h2 class="title">Recent Transactions</h2>
+          <table>
+            <tbody></tbody>
+          </table>
+        </div>
+          <!-- Second Column End -->
+    </section>
+    <!-- Container End -->
+  </main>
+  <!-- Main Content End -->
+
+  <!-- lucide icon url -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+
+  <!-- ChartJs -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Js file -->
+  <script src="main.js"></script>
+</body>
+
 </html>
